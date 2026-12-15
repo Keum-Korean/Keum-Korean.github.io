@@ -264,6 +264,21 @@ ul, ol { list-style: none; }
 .ratio-bar i.muted { background: var(--ink-mute); }
 .ratio-val { font-weight: 600; }
 
+/* P09 설계 카드 */
+.design-list { display: flex; flex-direction: column; gap: 10px; }
+.design-list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 22px 24px;
+  border-radius: 12px;
+  background: var(--bg-soft);
+}
+.design-num { font-size: 22px; font-weight: 800; color: var(--accent); line-height: 1.2; min-width: 28px; }
+.design-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-sub); margin-bottom: 4px; }
+.design-list h5 { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; margin-bottom: 4px; }
+.design-list p:last-child { font-size: 14.5px; color: var(--ink-sub); }
+
 /* P09 상품 목록 */
 .product-list li { display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid var(--dark-line); font-size: 15px; }
 .product-list span { color: var(--accent); font-weight: 700; }
