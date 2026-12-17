@@ -345,6 +345,10 @@ ul, ol { list-style: none; }
 .win p:last-child { font-size: 14px; color: var(--ink-sub); }
 .win-dark { background: var(--ink); color: #fff; }
 .win-dark p:last-child { color: var(--dark-sub); }
+.win-feature { grid-column: 1 / -1; background: var(--accent); color: #fff; }
+.win-feature .win-label { color: #fff; opacity: 0.85; }
+.win-feature h5 { font-size: 24px; }
+.win-feature p:last-child { color: #fff; font-size: 15px; font-weight: 600; }
 
 @media (max-width: 960px) {
   .clients, .clients-4 { grid-template-columns: 1fr; }
