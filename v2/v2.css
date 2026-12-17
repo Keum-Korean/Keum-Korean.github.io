@@ -29,3 +29,25 @@
   .sub-grid { grid-template-columns: 1fr; }
   .sub-card { padding: 28px 22px; }
 }
+
+/* 운영 매뉴얼 체크리스트 */
+.sub-card .project-lead { margin-bottom: 20px; }
+.manual-map { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+.manual-map > div { background: var(--bg-soft); border-radius: 10px; padding: 14px 16px; font-size: 14px; color: var(--ink-sub); }
+.mm-label { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+.ck-title { font-size: 15px; font-weight: 700; padding-top: 20px; border-top: 1px solid var(--line); margin-bottom: 14px; }
+.ck-title b { color: var(--accent); }
+.ck-title span { font-weight: 500; color: var(--ink-mute); font-size: 13px; margin-left: 6px; }
+.ck-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+.ck-col { border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.ck-phase { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+.ck-phase span { font-size: 12px; font-weight: 600; color: var(--ink-mute); margin-left: 8px; }
+.ck-area + .ck-area { margin-top: 12px; }
+.ck-area > p { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+.ck-area > p span { color: var(--ink-mute); font-weight: 600; }
+.ck-area li { position: relative; padding-left: 20px; font-size: 13px; line-height: 1.6; color: #33363d; }
+.ck-area li::before { content: ""; position: absolute; left: 0; top: 5px; width: 11px; height: 11px; border: 1.5px solid #b7bbc3; border-radius: 3px; }
+
+@media (max-width: 960px) {
+  .ck-grid, .manual-map { grid-template-columns: 1fr; }
+}
